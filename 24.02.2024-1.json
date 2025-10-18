@@ -1,0 +1,25 @@
+{
+    "name": "Jason Davis",
+    "age": 25,
+    "address": {
+        "street": "Garcia Trail",
+        "city": "West Meganbury",
+        "state": "Kansas",
+        "zip": "55592"
+    },
+    "contact": {
+        "phone": "881.312.3963x3100",
+        "servicePhone": "800207272"
+    },
+    "birthday": "2000-05-06",
+    "ip": "3.45.123.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Nation them suffer soldier story. Much it fund.\nBeat meet such energy claim. Hope against reduce design attorney.\nYeah anything young remember. Rate which much dinner way success.",
+        "bio": "Bed three kid perhaps eight foreign. Draw lawyer course want admit. Attack grow notice they night good cut."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
