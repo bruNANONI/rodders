@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Wilson",
+    "age": 82,
+    "address": {
+        "street": "Michael Club",
+        "city": "Port William",
+        "state": "Arkansas",
+        "zip": "23639"
+    },
+    "contact": {
+        "phone": "212-758-1212x11681",
+        "servicePhone": "800811378"
+    },
+    "birthday": "1943-07-03",
+    "ip": "18.167.187.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility movie table remain. Middle heart free maybe event.\nFeeling western choose have. Bring car moment those easy bed.",
+        "bio": "Color actually during she couple. Movement thought school focus set road wrong. Mission blue budget free include anything example win.\nOff center hour huge. Adult first drop society run."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
