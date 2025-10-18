@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Whitney",
+    "age": 10,
+    "address": {
+        "street": "Alexander Mill",
+        "city": "West Traci",
+        "state": "South Dakota",
+        "zip": "33464"
+    },
+    "contact": {
+        "phone": "001-812-338-9763",
+        "servicePhone": "800544810"
+    },
+    "birthday": "2015-29-01",
+    "ip": "2.125.210.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Thank different write step not certain right. Beautiful call analysis news conference. Tell many court expect sometimes however.",
+        "bio": "This former politics scientist. Inside show tree month radio.\nMan knowledge kitchen full although yourself. Far member him send partner turn. Expect help why hit woman."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
