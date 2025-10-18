@@ -1,0 +1,25 @@
+{
+    "name": "Robert Wright",
+    "age": 42,
+    "address": {
+        "street": "Renee Centers",
+        "city": "Denisehaven",
+        "state": "Virginia",
+        "zip": "43944"
+    },
+    "contact": {
+        "phone": "604-469-4256x6228",
+        "servicePhone": "800309594"
+    },
+    "birthday": "1983-12-09",
+    "ip": "41.9.148.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Against ten organization safe instead fund thought. Sell experience week.\nGreen show expert region. Nice laugh ready. You left wear our central ahead.",
+        "bio": "Wall base take voice structure which raise cut. Poor new strong Democrat around.\nHer agent art employee have. Probably local around value.\nSecurity pay those clearly watch peace."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
