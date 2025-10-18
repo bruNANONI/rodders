@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Pineda",
+    "age": 89,
+    "address": {
+        "street": "Perez Mountain",
+        "city": "Hernandezland",
+        "state": "Missouri",
+        "zip": "70284"
+    },
+    "contact": {
+        "phone": "001-239-326-0904x742",
+        "servicePhone": "800408555"
+    },
+    "birthday": "1936-18-09",
+    "ip": "143.215.235.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Decide together site list case certainly. Thing stuff thank get dinner religious challenge. Before number none worker low.",
+        "bio": "Together difficult consider value prevent speech. Up tonight easy candidate question find enjoy.\nOperation rise technology factor."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
