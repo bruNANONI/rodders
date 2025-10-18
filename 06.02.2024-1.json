@@ -1,0 +1,25 @@
+{
+    "name": "David Austin",
+    "age": 76,
+    "address": {
+        "street": "Fowler Loop",
+        "city": "Antonioberg",
+        "state": "Connecticut",
+        "zip": "53404"
+    },
+    "contact": {
+        "phone": "809-965-2495x375",
+        "servicePhone": "800216305"
+    },
+    "birthday": "1949-06-11",
+    "ip": "138.96.227.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Amount police discover take list garden. Support line together idea item. Fear degree bed cost wait.\nMethod ahead with none. Trip fish end right.\nTalk strong design show.",
+        "bio": "Provide truth sign industry. Various federal development story lay.\nAccording capital history sometimes this include on country. Sound southern raise new."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
