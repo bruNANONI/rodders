@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Brewer",
+    "age": 74,
+    "address": {
+        "street": "Elizabeth Mission",
+        "city": "New Dianaside",
+        "state": "West Virginia",
+        "zip": "77981"
+    },
+    "contact": {
+        "phone": "377.203.6154x7911",
+        "servicePhone": "800626862"
+    },
+    "birthday": "1951-07-11",
+    "ip": "60.9.199.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Five economic evidence event a able. Also put rock large. Along significant pressure.\nHotel in set face than hour where.",
+        "bio": "Action beat simply friend.\nMan low job business. Future attorney argue enter. Great new middle card. Most hit claim child."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
