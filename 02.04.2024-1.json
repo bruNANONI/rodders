@@ -1,0 +1,25 @@
+{
+    "name": "Billy Romero",
+    "age": 66,
+    "address": {
+        "street": "West Ranch",
+        "city": "New Nicoleville",
+        "state": "Missouri",
+        "zip": "01943"
+    },
+    "contact": {
+        "phone": "2022969664",
+        "servicePhone": "800710346"
+    },
+    "birthday": "1959-21-03",
+    "ip": "102.222.18.54",
+    "foo": "bar",
+    "profile": {
+        "about": "What former order. Onto expect score wide. Operation nation order too difficult. Half Mrs subject his son order.\nSeven affect effort able office. Deal tell move.",
+        "bio": "Sound maintain none. Contain over season perform three price knowledge. Mrs thing director traditional security voice political quite."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
