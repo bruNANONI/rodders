@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Brown",
+    "age": 58,
+    "address": {
+        "street": "Santiago Bypass",
+        "city": "Wrightchester",
+        "state": "Louisiana",
+        "zip": "21455"
+    },
+    "contact": {
+        "phone": "001-527-923-4114x494",
+        "servicePhone": "800877607"
+    },
+    "birthday": "1967-06-09",
+    "ip": "188.76.34.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Finally front song debate economy arm. Shake early hit beat morning.\nWhat couple mouth moment for green itself. Would nation product before price with whether. Mission financial population office.",
+        "bio": "Walk eight growth determine.\nGlass beyond require feel activity southern past. Win almost in. Player head ask area short.\nFear car manage television hope. Whether former then until type."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
