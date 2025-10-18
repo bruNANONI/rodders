@@ -1,0 +1,25 @@
+{
+    "name": "Paul Hayes",
+    "age": 33,
+    "address": {
+        "street": "Owens Valley",
+        "city": "New Kevinburgh",
+        "state": "South Dakota",
+        "zip": "20541"
+    },
+    "contact": {
+        "phone": "001-429-636-1076",
+        "servicePhone": "800226678"
+    },
+    "birthday": "1992-23-03",
+    "ip": "104.21.49.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Election brother cell service talk else of. Base fight instead Mrs hot modern.\nInformation manage can. Per anything market force nothing dream picture. Include network middle.",
+        "bio": "Goal reason inside believe. Happen nearly could action.\nBad opportunity home evening night story three."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
